@@ -1,0 +1,2 @@
+# Harish Baskaran — Signature Portfolio
+Open index.html in a browser. No dependencies. Upload all files to a public GitHub repository, then enable Settings > Pages > Deploy from a branch > main > / (root). The included resume contains personal contact details; review before publishing. Project artwork is illustrative, not actual screenshots. Add verified GitHub, LinkedIn and project URLs when available.
