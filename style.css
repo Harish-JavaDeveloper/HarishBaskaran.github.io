@@ -187,36 +187,6 @@ h2 {
   border: 1px solid var(--line);
   background: var(--card);
 }
-.contact .actions {
-  align-items: flex-start;
-}
-.contact button {
-  border: 0;
-}
-.email-options {
-  width: min(320px, 92vw);
-  padding: 22px;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--card);
-  color: var(--ink);
-  text-align: center;
-}
-.email-options::backdrop {
-  background: #10131c66;
-}
-.email-options button {
-  margin-top: 14px;
-  background: transparent;
-  color: var(--blue);
-}
-.email-options a {
-  display: block;
-  margin-top: 8px;
-}
-.email-options a:hover {
-  background: var(--soft);
-}
 .visual {
   background: #202d69;
   color: #fff;

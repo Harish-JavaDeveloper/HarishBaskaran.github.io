@@ -38,3 +38,10 @@ document.querySelectorAll("[data-filter]").forEach((b) =>
   }),
 );
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+const emailLink = document.querySelector("#email-link");
+emailLink.addEventListener("click", () => {
+  const help = document.querySelector("#email-help");
+  help.hidden = false;
+  help.textContent = `If no email app opens, copy this address: ${emailLink.pathname}`;
+});
